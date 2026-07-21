@@ -3,6 +3,8 @@
 
   display: grid;
   gap: var(--columns-gap);
+  background: var(--sub-brand-1-accent);
+  color: #fff;
 
   img {
     display: block;
@@ -15,6 +17,8 @@
   }
 
   .col {
+    padding: 32px;
+
     :first-child {
       margin-top: 0;
     }
