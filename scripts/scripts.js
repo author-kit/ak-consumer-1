@@ -1,6 +1,6 @@
 const libsBase = (() => {
   const { hostname, search } = window.location;
-  if (!['.aem.', '.stage.', 'local'].some((i) => hostname.includes(i))) return '/libs';
+  if (!['.aem.', '.stage.', '.da.', 'local'].some((i) => hostname.includes(i))) return '/libs';
   const branch = new URLSearchParams(search).get('libs') || 'main';
   if (!/^[a-zA-Z0-9_-]+$/.test(branch)) throw new Error('Invalid branch name.');
   if (branch === 'local') return 'http://localhost:6456/libs';
